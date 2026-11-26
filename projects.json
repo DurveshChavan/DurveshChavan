@@ -1,0 +1,41 @@
+{
+  "user": "DurveshChavan",
+  "line": "Durvesh *me = malloc(sizeof *me);",
+  "name": "Durvesh Chavan",
+  "sub": "B.Tech IT, VIIT Pune. Writes C, C++, TypeScript and Python.",
+  "contact": {
+    "email": "durveshchavan254@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/DurveshChavan/",
+    "portfolio": ""
+  },
+  "categories": {
+    "ml": { "label": "machine learning",    "dark": "#a78bfa", "light": "#6d4fd6" },
+    "fs": { "label": "full-stack and apps", "dark": "#6d8cff", "light": "#2f54d9" },
+    "sy": { "label": "systems",             "dark": "#f27a9b", "light": "#c43d66" },
+    "tl": { "label": "tools",               "dark": "#39c5e0", "light": "#0d8fb0" },
+    "ds": { "label": "problem solving",     "dark": "#e6c75a", "light": "#9a7a12" }
+  },
+  "rows": [
+    [
+      { "repo": "image_recognizer_ai", "title": "image_recognizer_ai", "cat": "ml", "addr": "0x0000",
+        "desc": "Drop an image, get boxes around whatever YOLOv10 finds.", "tags": "Flask · YOLOv10 · React", "width": 1000 }
+    ],
+    [
+      { "repo": "Pharmacy-Inventory-management-system-", "title": "Pharmacy system", "cat": "fs", "addr": "0x0800",
+        "desc": "Stock and sales for a medical store in Sindhudurg.", "tags": "React · Express · MySQL", "width": 590 },
+      { "free": true, "width": 400 }
+    ],
+    [
+      { "repo": "HTTP-Server-In-C", "title": "HTTP-Server-In-C", "cat": "sy", "addr": "0x0c00",
+        "desc": "Static files over raw TCP sockets.", "tags": "C · sockets", "width": 410 },
+      { "repo": "streak-calendar", "title": "streak-calendar", "cat": "fs", "addr": "0x0e00",
+        "desc": "Habit tracker with a home-screen widget.", "tags": "TypeScript · Android", "width": 580 }
+    ],
+    [
+      { "repo": "doomscroll-organizer", "title": "doomscroll-organizer", "cat": "tl", "addr": "0x1200",
+        "desc": "Saved reels in, a to-do list out.", "tags": "Python", "width": 710 },
+      { "free": true, "width": 280 }
+    ]
+  ],
+  "leetcode_repo": "LeetCode-DS-AA-Solutions"
+}
