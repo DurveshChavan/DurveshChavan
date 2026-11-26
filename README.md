@@ -29,7 +29,7 @@
 </picture>
 
 <p>
-<a href="mailto:[your-email]">[your-email]</a> · <a href="[your-linkedin-url]">LinkedIn</a>
+<a href="mailto:durveshchavan254@gmail.com">durveshchavan254@gmail.com</a> · <a href="https://www.linkedin.com/in/DurveshChavan/">LinkedIn</a>
 <!-- · <a href="[your-portfolio-url]">Portfolio</a> -->
 </p>
 
